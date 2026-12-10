@@ -32,7 +32,7 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 <style>
 :root{
   --bg:#F7F4EE; --white:#FFFFFF; --sand:#EDE7DC; --stone:#8B8479; --ink:#2A2925; --soft:#5C5A54;
-  --olive:#56614A; --line:rgba(42,41,37,.14);
+  --olive:#8C7A45; --line:rgba(42,41,37,.14);
   --serif:'Cormorant Garamond',Georgia,serif; --sans:Jost,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -69,7 +69,7 @@ section{padding:150px 0}
 .menu a{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);transition:color .3s}
 .menu a:hover{color:var(--ink)}
 .pitchon{justify-self:end;text-align:right;line-height:1}
-.pitchon img{height:30px;width:auto}
+.pitchon img{height:46px;width:auto}
 .pitchon .wm{font-family:var(--serif);font-size:19px;letter-spacing:.32em;font-weight:400}
 .pitchon small{display:block;font-size:8px;letter-spacing:.55em;color:var(--stone);margin-top:5px}
 
@@ -165,7 +165,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
   .menu{display:none}
   .top .wrap{grid-template-columns:1fr auto}
   .mark b{font-size:17px}
-  .pitchon .wm{font-size:15px}
+  .pitchon img{height:38px}
   .hero{padding-top:140px}
   .hero .actions{flex-direction:column;align-items:center;gap:26px}
   .band{margin-top:60px;padding:0}
@@ -189,7 +189,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
   <div class="wrap">
     <a class="mark" href="#"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></a>
     <nav class="menu"><a href="#lugar">O lugar</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
-    <div class="pitchon" id="pitchon-logo"><div class="wm">PITCHON</div><small>IMÓVEIS</small></div>
+    <div class="pitchon" id="pitchon-logo"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
   </div>
 </header>
 
@@ -291,7 +291,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
   <div class="wrap">
     <div class="row">
       <div class="mark"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></div>
-      <div class="pitchon" id="pitchon-logo2"><div class="wm">PITCHON</div><small>IMÓVEIS</small></div>
+      <div class="pitchon" id="pitchon-logo2"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
     </div>
     <p class="disc">Imagens reais do empreendimento, de caráter ilustrativo. Valores, condições e disponibilidade sujeitos a alteração e confirmados no atendimento. Este não é o site oficial do empreendimento.</p>
   </div>
@@ -326,7 +326,7 @@ const CONFIG = {
   meuWhatsApp: '5531997379436',
   meuNome: 'Rafael Campos',
   meuCreci: 'CRECI-MG 61538',
-  logoPitchon: ''                 // quando tiver o arquivo: 'img/pitchon.png'
+  logoPitchon: 'img/pitchon.png'
 };
 const MENSAGENS = {
   info:   'Olá! Vi a apresentação do Vila Del Rey Anexo e gostaria de receber as informações.',
